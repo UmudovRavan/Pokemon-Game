@@ -1,0 +1,17 @@
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Persistance\bin\Debug\net8.0\PokemonAPI.Persistance.deps.json
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Persistance\bin\Debug\net8.0\PokemonAPI.Persistance.runtimeconfig.json
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Persistance\bin\Debug\net8.0\PokemonAPI.Persistance.dll
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Persistance\bin\Debug\net8.0\PokemonAPI.Persistance.pdb
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Persistance\bin\Debug\net8.0\PokemonAPI.Domain.dll
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Persistance\bin\Debug\net8.0\PokemonAPI.Domain.pdb
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Persistance\obj\Debug\net8.0\PokemonAPI.Persistance.csproj.AssemblyReference.cache
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Persistance\obj\Debug\net8.0\PokemonAPI.Persistance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Persistance\obj\Debug\net8.0\PokemonAPI.Persistance.AssemblyInfoInputs.cache
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Persistance\obj\Debug\net8.0\PokemonAPI.Persistance.AssemblyInfo.cs
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Persistance\obj\Debug\net8.0\PokemonAPI.Persistance.csproj.CoreCompileInputs.cache
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Persistance\obj\Debug\net8.0\PokemonA.BAB3BABB.Up2Date
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Persistance\obj\Debug\net8.0\PokemonAPI.Persistance.dll
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Persistance\obj\Debug\net8.0\refint\PokemonAPI.Persistance.dll
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Persistance\obj\Debug\net8.0\PokemonAPI.Persistance.pdb
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Persistance\obj\Debug\net8.0\PokemonAPI.Persistance.genruntimeconfig.cache
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Persistance\obj\Debug\net8.0\ref\PokemonAPI.Persistance.dll

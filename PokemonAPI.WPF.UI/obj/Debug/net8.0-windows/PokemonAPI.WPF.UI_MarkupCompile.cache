@@ -1,0 +1,20 @@
+﻿PokemonAPI.WPF.UI
+
+
+winexe
+C#
+.cs
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.WPF.UI\obj\Debug\net8.0-windows\
+PokemonAPI.WPF.UI
+none
+false
+TRACE;DEBUG;NET;NET8_0;NETCOREAPP
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.WPF.UI\App.xaml
+81354605786
+
+211598704845
+200-520963340
+MainWindow.xaml;Views\Battle\BattleView.xaml;Views\Category\CategoryView.xaml;Views\Game\GameView.xaml;Views\Gym\GymInteriorView.xaml;Views\MainMenu\MainMenuView.xaml;Views\Tournaments\TournamentListView.xaml;Views\Trainer\TrainerRegistrationView.xaml;
+
+False
+

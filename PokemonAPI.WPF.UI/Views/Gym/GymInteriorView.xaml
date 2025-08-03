@@ -1,0 +1,40 @@
+﻿<Window x:Class="PokemonAPI.WPF.UI.Views.Gym.GymInteriorView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Gym Interior" Height="720" Width="1280"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="/Images/Gym/Gymm.jpg" Stretch="UniformToFill"/>
+        </Grid.Background>
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- Başlıq -->
+            <TextBlock x:Name="GymNameTextBlock" Text="Pewter City Gym" Grid.Row="0" 
+                       FontSize="48" FontWeight="Bold" Foreground="White" HorizontalAlignment="Center" Margin="20">
+                <TextBlock.Effect>
+                    <DropShadowEffect Color="Black" ShadowDepth="3" BlurRadius="8"/>
+                </TextBlock.Effect>
+            </TextBlock>
+
+            <!-- Gym Lideri və Meydan Oxuma Düyməsi -->
+            <StackPanel Grid.Row="1" VerticalAlignment="Center" HorizontalAlignment="Center">
+                <!-- Buraya Gym Liderinin şəkli gələcək -->
+               
+                <TextBlock x:Name="LeaderNameTextBlock" Text="Leader: Brock" FontSize="28" FontWeight="SemiBold" Foreground="White" HorizontalAlignment="Center"/>
+                <Button Content="Challenge Leader" Margin="0,30,0,0" Padding="30,15" FontSize="22" FontWeight="Bold"
+                        Background="#D32F2F" Foreground="White" Cursor="Hand" Click="ChallengeButton_Click"/>
+            </StackPanel>
+
+            <!-- Geri Qayıtma Düyməsi -->
+            <Button Content="&lt; Back to Main Menu" Grid.Row="2" HorizontalAlignment="Left" VerticalAlignment="Bottom" 
+                    Margin="20" Padding="15,8" Background="#00000080" Foreground="White" Click="BackButton_Click"/>
+        </Grid>
+    </Grid>
+</Window>

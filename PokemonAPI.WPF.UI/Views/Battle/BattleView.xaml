@@ -1,0 +1,146 @@
+﻿<Window x:Class="PokemonAPI.WPF.UI.Views.Battle.BattleView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Gym Battle!" Height="600" Width="800"
+        WindowStartupLocation="CenterScreen" ResizeMode="CanMinimize">
+
+    <!-- Style for HP Bars -->
+    <Window.Resources>
+        <Style x:Key="HpBarStyle" TargetType="ProgressBar">
+            <Setter Property="Height" Value="20"/>
+            <Setter Property="BorderThickness" Value="2"/>
+            <Setter Property="BorderBrush" Value="Black"/>
+            <Setter Property="Foreground" Value="Green"/>
+            <Setter Property="Background" Value="LightGray"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ProgressBar">
+                        <Grid>
+                            <Border BorderBrush="{TemplateBinding BorderBrush}" 
+                                    BorderThickness="{TemplateBinding BorderThickness}" 
+                                    Background="{TemplateBinding Background}" 
+                                    CornerRadius="2"/>
+                            <Grid x:Name="PART_Track">
+                                <Border x:Name="PART_Indicator" 
+                                        Background="{TemplateBinding Foreground}" 
+                                        HorizontalAlignment="Left" 
+                                        CornerRadius="2"/>
+                            </Grid>
+                        </Grid>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <!-- Background Image for the Battle Arena -->
+        <Grid.Background>
+            <ImageBrush ImageSource="/Images/Battle/background.jpg" Stretch="UniformToFill" Opacity="0.9"/>
+        </Grid.Background>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="2*"/>
+            <!-- Opponent Area -->
+            <RowDefinition Height="1*"/>
+            <!-- Battle Log & Actions -->
+            <RowDefinition Height="2*"/>
+            <!-- Player Area -->
+        </Grid.RowDefinitions>
+
+        <!-- === OPPONENT POKEMON AREA (TOP) === -->
+        <Grid Grid.Row="0" Margin="20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="2*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Opponent Info Box -->
+            <Border Grid.Column="0" Background="#4CFFFFFF" CornerRadius="10" Padding="10" 
+                    VerticalAlignment="Top" HorizontalAlignment="Left" MinWidth="200">
+                <StackPanel>
+                    <TextBlock x:Name="OpponentPokemonName" Text="Gym Leader's Pokémon" FontSize="18" FontWeight="Bold" Foreground="White" TextWrapping="Wrap"/>
+                    <TextBlock Text="HP" FontSize="12" Foreground="White" Margin="0,5,0,2"/>
+                    <ProgressBar x:Name="OpponentHpBar" Value="100" Maximum="100" Style="{StaticResource HpBarStyle}"/>
+                </StackPanel>
+            </Border>
+
+            <!-- Opponent Pokemon Image -->
+            <Image x:Name="OpponentPokemonImage" Grid.Column="1" 
+                   Source="/Images/Battle/charizardpng.png"  
+                   HorizontalAlignment="Right" Margin="0,10,10,-9"/>
+        </Grid>
+
+        <!-- === PLAYER POKEMON AREA (BOTTOM) === -->
+        <Grid Grid.Row="2" Margin="20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Player Pokemon Image -->
+            <Image x:Name="PlayerPokemonImage" Grid.Column="0" 
+                   Source="/Images/Battle/download.png" 
+                   HorizontalAlignment="Left" Margin="50,0,0,0"/>
+
+            <!-- Player Info Box -->
+            <Border Grid.Column="1" Background="#4CFFFFFF" CornerRadius="10" Padding="10" 
+                    VerticalAlignment="Bottom" HorizontalAlignment="Right" MinWidth="200">
+                <StackPanel>
+                    <TextBlock x:Name="PlayerPokemonName" Text="Your Pokémon" FontSize="18" FontWeight="Bold" Foreground="White" TextWrapping="Wrap"/>
+                    <TextBlock Text="HP" FontSize="12" Foreground="White" Margin="0,5,0,2"/>
+                    <ProgressBar x:Name="PlayerHpBar" Value="100" Maximum="100" Style="{StaticResource HpBarStyle}"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+
+        <!-- === BATTLE LOG AND ACTIONS (MIDDLE) === -->
+        <Grid Grid.Row="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- Battle Log -->
+            <Border Grid.Row="0" BorderBrush="#FF333333" BorderThickness="2" Background="#D8000000" 
+                    CornerRadius="5" Margin="20,0,20,10" Padding="10">
+                <TextBlock x:Name="BattleLogText" Text="Waiting for battle to start..." FontSize="16" 
+                           Foreground="White" TextWrapping="Wrap" VerticalAlignment="Center" TextAlignment="Center"/>
+            </Border>
+
+            <!-- Action Button -->
+            <Button x:Name="FightButton" Grid.Row="1" Content="FIGHT!" Height="50" Width="200" 
+                    HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="0,0,0,10"
+                    FontSize="22" FontWeight="Bold" Background="#FFD9534F" Foreground="White"
+                    Click="FightButton_Click">
+                <Button.Style>
+                    <Style TargetType="Button">
+                        <Setter Property="Cursor" Value="Hand"/>
+                        <Setter Property="Template">
+                            <Setter.Value>
+                                <ControlTemplate TargetType="Button">
+                                    <Border x:Name="border" Background="{TemplateBinding Background}" 
+                                            BorderBrush="Black" BorderThickness="2" CornerRadius="5">
+                                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                    </Border>
+                                    <ControlTemplate.Triggers>
+                                        <Trigger Property="IsMouseOver" Value="True">
+                                            <Setter TargetName="border" Property="Background" Value="#FFC9302C"/>
+                                        </Trigger>
+                                        <Trigger Property="IsEnabled" Value="False">
+                                            <Setter Property="Background" Value="Gray"/>
+                                            <Setter Property="Foreground" Value="DarkGray"/>
+                                        </Trigger>
+                                    </ControlTemplate.Triggers>
+                                </ControlTemplate>
+                            </Setter.Value>
+                        </Setter>
+                    </Style>
+                </Button.Style>
+            </Button>
+        </Grid>
+    </Grid>
+</Window>

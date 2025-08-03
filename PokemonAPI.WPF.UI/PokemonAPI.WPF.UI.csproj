@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Images\Category\pokemon-tcg-pocket-169-en.png" />
+    <None Remove="Images\MainMenu\maxresdefault.jpg" />
+    <None Remove="Images\Trainer\download.jpeg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Core\Models\" />
+    <Folder Include="Core\Interfaces\" />
+    <Folder Include="Images\Gym\" />
+    <Folder Include="Images\Battle\" />
+    <Folder Include="Images\Tournament\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PokemonAPI.Contract\PokemonAPI.Contract.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\Category\pokemon-tcg-pocket-169-en.png" />
+    <Resource Include="Images\MainMenu\maxresdefault.jpg" />
+    <Resource Include="Images\Trainer\download.jpeg" />
+  </ItemGroup>
+
+</Project>

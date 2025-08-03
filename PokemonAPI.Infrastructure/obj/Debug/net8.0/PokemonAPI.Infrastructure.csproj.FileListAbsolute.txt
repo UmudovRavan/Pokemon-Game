@@ -1,0 +1,11 @@
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Infrastructure\bin\Debug\net8.0\PokemonAPI.Infrastructure.deps.json
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Infrastructure\bin\Debug\net8.0\PokemonAPI.Infrastructure.dll
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Infrastructure\bin\Debug\net8.0\PokemonAPI.Infrastructure.pdb
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Infrastructure\obj\Debug\net8.0\PokemonAPI.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Infrastructure\obj\Debug\net8.0\PokemonAPI.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Infrastructure\obj\Debug\net8.0\PokemonAPI.Infrastructure.AssemblyInfo.cs
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Infrastructure\obj\Debug\net8.0\PokemonAPI.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Infrastructure\obj\Debug\net8.0\PokemonAPI.Infrastructure.dll
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Infrastructure\obj\Debug\net8.0\refint\PokemonAPI.Infrastructure.dll
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Infrastructure\obj\Debug\net8.0\PokemonAPI.Infrastructure.pdb
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Infrastructure\obj\Debug\net8.0\ref\PokemonAPI.Infrastructure.dll

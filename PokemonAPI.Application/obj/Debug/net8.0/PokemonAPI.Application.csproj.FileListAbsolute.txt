@@ -1,0 +1,17 @@
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Application\bin\Debug\net8.0\PokemonAPI.Application.deps.json
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Application\bin\Debug\net8.0\PokemonAPI.Application.dll
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Application\bin\Debug\net8.0\PokemonAPI.Application.pdb
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Application\bin\Debug\net8.0\PokemonAPI.Contract.dll
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Application\bin\Debug\net8.0\PokemonAPI.Domain.dll
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Application\bin\Debug\net8.0\PokemonAPI.Contract.pdb
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Application\bin\Debug\net8.0\PokemonAPI.Domain.pdb
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Application\obj\Debug\net8.0\PokemonAPI.Application.csproj.AssemblyReference.cache
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Application\obj\Debug\net8.0\PokemonAPI.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Application\obj\Debug\net8.0\PokemonAPI.Application.AssemblyInfoInputs.cache
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Application\obj\Debug\net8.0\PokemonAPI.Application.AssemblyInfo.cs
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Application\obj\Debug\net8.0\PokemonAPI.Application.csproj.CoreCompileInputs.cache
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Application\obj\Debug\net8.0\PokemonA.1D39A4BB.Up2Date
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Application\obj\Debug\net8.0\PokemonAPI.Application.dll
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Application\obj\Debug\net8.0\refint\PokemonAPI.Application.dll
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Application\obj\Debug\net8.0\PokemonAPI.Application.pdb
+C:\Users\Ravan\Desktop\MVC C#\PokemonAPI\PokemonAPI.Application\obj\Debug\net8.0\ref\PokemonAPI.Application.dll

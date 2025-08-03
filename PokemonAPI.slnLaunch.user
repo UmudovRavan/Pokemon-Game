@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "PokemonAPI.API\\PokemonAPI.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "PokemonAPI.WPF.UI\\PokemonAPI.WPF.UI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
